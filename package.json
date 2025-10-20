@@ -1,6 +1,6 @@
 {
-  "name": "rivescript",
-  "version": "2.2.1",
+  "name": "@nualang/rivescript",
+  "version": "2.2.2-alpha1",
   "description": "RiveScript is a scripting language for chatterbots, making it easy to write trigger/response pairs for building up a bot's intelligence.",
   "keywords": [
     "bot",
@@ -12,7 +12,7 @@
     "buddyscript"
   ],
   "homepage": "https://www.rivescript.com/",
-  "author": "Noah Petherbridge <root@kirsle.net> (https://www.kirsle.net/)",
+  "author": "mcqj <john.mcquillan@nualang.com>",
   "main": "src/rivescript.js",
   "files": [
     "README.md",
@@ -41,7 +41,8 @@
     "Mark Downey <mark@thebakery.io> (http://thebakery.io)",
     "Mike Rombout <mike.rombout1@gmail.com> (http://www.mikero.nl/)",
     "Philip Nuzhnyi (https://github.com/callmephilip)",
-    "pirelaurent (https://github.com/pirelaurent)"
+    "pirelaurent (https://github.com/pirelaurent)",
+    "Noah Petherbridge <root@kirsle.net> (https://www.kirsle.net/)"
   ],
   "license": "MIT",
   "bugs": {
