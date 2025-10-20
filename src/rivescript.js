@@ -303,7 +303,7 @@ const RiveScript = (function () {
 
 			// Webpack and browserify define `process.browser` so this is the best place
 			// to check if we're running in a web environment.
-			if (process.browser) {
+			if (typeof window != "undefined" && typeof window.document !== "undefined") {
 				return "web";
 			}
 
